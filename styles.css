@@ -1,0 +1,27 @@
+#nav-bar {
+  position: fixed;
+  top: 0;
+  left: 150px;
+  }
+
+ul {
+  margin: 20px;
+}
+
+li {
+  display: inline-block;
+}
+
+.nav-link {
+  display: flex;
+  flex-direction: row;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}
+
+
+
